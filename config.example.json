@@ -1,0 +1,36 @@
+{
+  "baseUrl": "https://forum.example.com/",
+  "forums": [
+    12,
+    "https://forum.example.com/viewforum.php?f=34",
+    { "id": 56, "start": 0, "maxPages": 10 }
+  ],
+  "onlyFirstPost": true,
+  "storageDir": "./data",
+  "downloadImages": false,
+  "dedupeBy": "post",
+  "transport": {
+    "mode": "html-dir",
+    "htmlDir": "./html",
+    "importDir": "./imports",
+    "userAgent": "phpbb-crawler/0.1 (local archiver)",
+    "headers": { "Accept-Language": "fr,en;q=0.8" },
+    "cookies": "",
+    "timeoutMs": 30000
+  },
+  "rateLimit": {
+    "minDelayMs": 3000,
+    "maxDelayMs": 8000,
+    "concurrency": 1,
+    "maxRetries": 3,
+    "backoff": { "baseMs": 5000, "factor": 2, "maxMs": 120000 }
+  },
+  "parser": { "removeBlockquotes": true, "removeSignatures": true },
+  "filters": {
+    "excludeAuthors": [],
+    "includeKeywords": [],
+    "excludeKeywords": [],
+    "ignoreMasked": true,
+    "onlyNumeric": false
+  }
+}

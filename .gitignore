@@ -1,0 +1,8 @@
+node_modules/
+/data/
+/html/
+/imports/
+# May contain session cookies
+/config.json
+/config.js
+/config.local.*

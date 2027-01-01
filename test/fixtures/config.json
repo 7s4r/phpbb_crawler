@@ -1,0 +1,6 @@
+{
+  "baseUrl": "https://forum.example.com/",
+  "forums": [{ "id": 7, "maxPages": 5 }],
+  "storageDir": "../../data/demo",
+  "transport": { "mode": "html-dir", "htmlDir": "./html" }
+}
